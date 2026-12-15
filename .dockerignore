@@ -1,0 +1,5 @@
+bin/
+gateway/node_modules/
+server.log
+data/account.txt
+.git/

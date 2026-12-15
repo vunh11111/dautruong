@@ -1,0 +1,34 @@
+2026-12-01 17:11:58 [INFO] server chay: tcp 5500, udp 5501, multicast 239.255.42.99:5502, 64 cau hoi, thoi gian 30/30/60 giay
+2026-12-01 17:12:31 [INFO] server dung (nhan tin hieu)
+2026-12-01 21:03:39 [INFO] server chay: tcp 5500, udp 5501, multicast 239.255.42.99:5502, 64 cau hoi, thoi gian 30/30/60 giay
+2026-12-01 21:03:52 [INFO] ket noi moi 127.0.0.1:51256 (slot 0)
+2026-12-01 21:04:11 [INFO] dang nhap admin (ADMIN) tu 127.0.0.1:51256
+2026-12-01 21:05:27 [INFO] ket noi moi 127.0.0.1:43936 (slot 1)
+2026-12-01 21:05:29 [INFO] ket noi moi 127.0.0.1:48074 (slot 2)
+2026-12-01 21:05:30 [INFO] ket noi moi 127.0.0.1:48084 (slot 3)
+2026-12-01 21:05:31 [INFO] ket noi moi 127.0.0.1:48090 (slot 4)
+2026-12-01 21:05:51 [INFO] dang ky minh
+2026-12-01 21:05:53 [INFO] dang nhap minh (PLAYER) tu 127.0.0.1:43936
+2026-12-01 21:06:02 [INFO] dang ky min
+2026-12-01 21:06:04 [INFO] dang nhap min (PLAYER) tu 127.0.0.1:48074
+2026-12-01 21:06:15 [INFO] dang ky vuha
+2026-12-01 21:06:17 [INFO] dang nhap vuha (PLAYER) tu 127.0.0.1:48084
+2026-12-01 21:06:26 [INFO] dang ky nhixinh
+2026-12-01 21:06:27 [INFO] dang nhap nhixinh (PLAYER) tu 127.0.0.1:48090
+2026-12-01 21:06:36 [INFO] GAME_START 4 nguoi choi
+2026-12-01 21:06:46 [INFO] chon nguoi choi chinh: minh
+2026-12-01 21:07:19 [INFO] round 2: MAIN_WRONG (dap an A, chinh minh, 0 phu dung, 3 phu sai)
+2026-12-01 21:07:19 [INFO] loai minh (MAIN_WRONG)
+2026-12-01 21:07:19 [INFO] loai min (WRONG)
+2026-12-01 21:07:19 [INFO] loai vuha (WRONG)
+2026-12-01 21:07:19 [INFO] loai nhixinh (WRONG)
+2026-12-01 21:07:19 [INFO] GAME_OVER NO_WINNER||0
+2026-12-01 21:07:55 [INFO] GAME_START 4 nguoi choi
+2026-12-01 21:07:58 [INFO] chon nguoi choi chinh: vuha
+2026-12-01 21:08:31 [INFO] round 2: MAIN_CORRECT (dap an C, chinh vuha, 2 phu dung, 1 phu sai)
+2026-12-01 21:08:31 [INFO] loai minh (WRONG)
+2026-12-01 21:09:04 [INFO] round 3: MAIN_CORRECT (dap an D, chinh vuha, 1 phu dung, 1 phu sai)
+2026-12-01 21:09:04 [INFO] loai min (WRONG)
+2026-12-01 21:09:37 [INFO] round 4: MAIN_WRONG (dap an B, chinh vuha, 1 phu dung, 0 phu sai)
+2026-12-01 21:09:37 [INFO] loai vuha (MAIN_WRONG)
+2026-12-01 21:09:37 [INFO] GAME_OVER LAST_ONE|nhixinh|40

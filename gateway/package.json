@@ -1,0 +1,8 @@
+{
+  "name": "dautruong-gateway",
+  "version": "1.0.0",
+  "description": "Cầu nối WebSocket/JSON <-> TCP nhị phân cho Đấu trường tri thức",
+  "main": "gateway.js",
+  "scripts": { "start": "node gateway.js" },
+  "dependencies": { "ws": "8.18.0" }
+}
